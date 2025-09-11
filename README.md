@@ -1,6 +1,6 @@
 # Start Dev Env
 
-Launch Symfony + Quasar in a single click from VS Code.
+Launch local Server in a single click from VS Code.
 
 ---
 
@@ -83,3 +83,5 @@ Issues on GitHub are welcome
 ## License
 
 MIT
+
+<a href="https://www.flaticon.com/free-icons/rocket" title="rocket icons">Rocket icons created by Freepik - Flaticon</a>

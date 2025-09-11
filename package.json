@@ -51,5 +51,13 @@
     "eslint": "^8.56.0",
     "mocha": "^11.7.2",
     "typescript": "^5.3.3"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mJeromeDiaz/start-dev-env.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mJeromeDiaz/start-dev-env/issues"
+  },
+  "homepage": "https://github.com/mJeromeDiaz/start-dev-env#readme"
 }
