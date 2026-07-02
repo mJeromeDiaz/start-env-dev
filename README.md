@@ -26,19 +26,21 @@ You can optionally configure it via a `.vscode/launch.json` file.
 
 ```json
 {
-  "backend": {
-    "path": "api",
-    "commands": [
-      "symfony server:stop",
-      "symfony server:start"
-    ]
-  },
-  "frontend": {
-    "path": "front",
-    "commands": [
-      "quasar dev"
-    ]
-  }
+   "devEnv": {
+      "api": {
+         "cwd": "./PATH_TO_BACKEND_FOLDER",
+         "commands": [
+            "COMMAND_1",
+            "COMMAND_2"
+         ]
+      },
+      "front": {
+         "cwd": "./PATH_TO_FRONTEND_FOLDER",
+         "commands": [
+            "COMMAND_1"
+         ]
+      }
+   }
 }
 ```
 
